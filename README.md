@@ -1,1 +1,3 @@
-# tds-ga6-chart-1797637021
+# TDS GA6 Chart Automation
+
+Automated agent script to solve the chart extraction task.
